@@ -1,0 +1,12 @@
+{
+  "name": "toropass-wallet",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && esbuild src/service-worker.ts --target=es2020 --charset=utf8 --outfile=service-worker.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}
